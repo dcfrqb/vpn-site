@@ -1,3 +1,4 @@
+import CookiePlate from "@/components/CookiePlate";
 import type { Metadata, Viewport } from "next";
 // Fonts ship with the app (no build-time or runtime requests to Google).
 import "@fontsource-variable/onest";
@@ -20,7 +21,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ru">
-      <body>{children}</body>
+      <body>{children}<CookiePlate /></body>
     </html>
   );
 }

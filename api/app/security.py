@@ -81,6 +81,7 @@ class RateLimiter:
     """Sliding-window counter per key, in process memory (one api replica)."""
 
     LIMITS = {
+        "funnel": (60, 60),
         "checkout_quote": (60, 60),
         "checkout_start": (10, 60),
         "checkout_status": (30, 60),
