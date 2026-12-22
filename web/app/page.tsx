@@ -1,5 +1,4 @@
 import CabinetPreview from "@/components/CabinetPreview";
-import CookiePlate from "@/components/CookiePlate";
 import Device from "@/components/Device";
 import Nav from "@/components/Nav";
 import Plans from "@/components/Plans";
@@ -174,7 +173,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <footer>
+      <footer id="contacts">
         <div className="wrap fgrid">
           <div>
             <div className="fbrand">
@@ -190,8 +189,8 @@ export default async function Home() {
             <a href="/legal/privacy">политика обработки данных</a>
             <a href="/legal/consent">согласие на обработку данных</a>
             <a href="/legal/refunds">оплата и возвраты</a>
-            <a href="/legal/details">реквизиты</a>
             <a href="/legal/cookies">cookie</a>
+            <a href="#cookie-settings">настройки cookie</a>
           </div>
           <div>
             <h5>помощь</h5>
@@ -206,7 +205,6 @@ export default async function Home() {
         </div>
       </footer>
 
-      <CookiePlate />
     </>
   );
 }

@@ -374,6 +374,7 @@ def test_migrations_recorded(client):
         "0002_tg_app_login",
         "0003_google_login",
         "0004_mail_delivery",
+        "0005_funnel",
     ]
 
 

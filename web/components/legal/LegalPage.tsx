@@ -9,10 +9,10 @@ export default function LegalPage({ document, children }: { document: LegalDocum
       <h1>{document.title}</h1>
       <p>{document.intro}</p>
       {document.draft && <aside className="legal-note" aria-label="Статус документа">
-        <p>Проект для проверки, версия {LEGAL_VERSION}. До утверждения он не применяется к действующим покупкам. Условия требуют проверки правовой модели сервиса, реквизитов и обработки данных.</p>
+        <p>Проект для проверки, версия {LEGAL_VERSION}. До утверждения он не применяется к действующим покупкам. Условия требуют проверки правовой модели сервиса и обработки данных.</p>
       </aside>}
       <nav aria-label="Документы">
-        <a href="/legal/offer">оферта</a><a href="/legal/privacy">данные</a><a href="/legal/consent">согласие</a><a href="/legal/cookies">cookie</a><a href="/legal/refunds">возвраты</a><a href="/legal/details">реквизиты</a>
+        <a href="/legal/offer">оферта</a><a href="/legal/privacy">данные</a><a href="/legal/consent">согласие</a><a href="/legal/cookies">cookie</a><a href="/legal/refunds">возвраты</a><a href="/#contacts">контакты</a>
       </nav>
       {children}
       {document.sections.map((section) => <section key={section.title}>
