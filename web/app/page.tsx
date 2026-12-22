@@ -1,8 +1,14 @@
+import { publicMetadata } from "@/lib/public-metadata";
 import CabinetPreview from "@/components/CabinetPreview";
 import Device from "@/components/Device";
 import Nav from "@/components/Nav";
 import Plans from "@/components/Plans";
 import { getNetwork, getPlans } from "@/lib/api";
+
+export const metadata = publicMetadata(
+  "/", "CRS VPN | Тарифы и подключение VPN для телефона и компьютера",
+  "Сравните тарифы CRS VPN по цене, сроку и числу устройств. Выберите подписку и получите ссылку для подключения в личном кабинете.",
+);
 
 export const dynamic = "force-dynamic";
 
@@ -18,6 +24,10 @@ export default async function Home() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        "@context": "https://schema.org", "@type": "WebSite",
+        name: "CRS VPN", url: "https://vpn.crs-projects.com/", inLanguage: "ru",
+      }) }} />
       <div className="wrap">
         <Nav nodes={nodes} countries={exits.length} />
         <hr className="hair" />

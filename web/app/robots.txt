@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_deploy
+Disallow: /healthz
+
+Sitemap: https://vpn.crs-projects.com/sitemap.xml

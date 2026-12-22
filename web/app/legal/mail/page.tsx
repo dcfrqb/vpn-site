@@ -1,4 +1,5 @@
-export const metadata = { title: "служебная почта · crs·vpn" };
+import { publicMetadata } from "@/lib/public-metadata";
+export const metadata = publicMetadata("/legal/mail", "Служебная почта | CRS VPN", "Как CRS VPN отправляет подтверждения регистрации и письма для восстановления доступа.");
 
 const sections = [
   {
